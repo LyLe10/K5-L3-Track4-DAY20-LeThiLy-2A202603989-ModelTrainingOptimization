@@ -1,0 +1,28 @@
+{
+ "run": "res_s1",
+ "weights": "runs/res_s1/weights/best.pt",
+ "split": "test",
+ "imgsz": 640,
+ "env": {
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.4.226",
+  "device": "Tesla T4",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "git": "e077e8a-dirty"
+ },
+ "inputs": {
+  "weights_sha256": "5af9982df711c142037481165b5b9bbdf3ce4245c04a9ee100b29a62a26ee7cd",
+  "data_split_sha256": "e253b82729d320adc9ea2f8c4f61bb505074aead33d85fbad5b7aa06975bce36",
+  "threshold": 0.4004,
+  "imgsz_override": null,
+  "device": "0",
+  "preview": false
+ },
+ "threshold": 0.4004,
+ "map50_95": 0.4921703803285794,
+ "map50": 0.7048237874931104,
+ "precision": 0.8680061115276032,
+ "recall": 0.6320208034923923,
+ "n_classes_seen": 12
+}
